@@ -1,8 +1,10 @@
 # Toki
 
-A local-first screen-time tracker for Windows, and for Linux under Hyprland. Toki records which application holds the
+**Toki is a free, open-source, local-first screen-time tracker for Windows 10/11, and for Linux under Hyprland.** It records which application holds the
 foreground and, for browsers, which domain, into a private SQLite database on your own
 disk. There is no cloud, no account, and no network code anywhere in the daemon.
+
+[Website](https://toki.achintyakj.tech) · [Download](https://github.com/Ciatel-Arlanta/Toki/releases/latest) · MIT licensed
 
 ```
 3h 42m today — Zen 1h 20m (github.com, docs.google.com…), Code 1h 05m, Discord 40m…
