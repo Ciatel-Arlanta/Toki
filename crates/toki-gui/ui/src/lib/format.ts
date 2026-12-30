@@ -9,6 +9,7 @@ import { clockText } from "./clock.svelte";
  * column is right-aligned, so they already agree at the decimal end.
  */
 export function formatDuration(ms: number): string {
+  if (ms === 0) return "0m";
   const totalMinutes = Math.round(ms / 60_000);
   const hours = Math.floor(totalMinutes / 60);
   const minutes = totalMinutes % 60;
